@@ -1,5 +1,5 @@
 {
- "week": "Acquisition à fond : tu filmes, j'envoie les montages ici, tu postes",
+ "week": "Focus : Snap démo · Motion design · Carrousels",
  "accounts": [
   {
    "id": "angelo",
@@ -9,40 +9,40 @@
     {
      "id": "day",
      "name": "📌 Aujourd'hui",
-     "rhythm": "À filmer, puis tu m'envoies tout",
+     "rhythm": "Ta journée",
      "how": "",
      "steps": [
       [
-       "🖥️",
-       "Écran brut",
-       "1 min · ozbstacker.io/fr?film=1 · sans parler"
-      ],
-      [
-       "🎥",
-       "Toi à l'ordi",
-       "40 s · téléphone posé, tu cliques, sans parler"
+       "📱",
+       "Snap démo",
+       "Tourne, poste (TikTok + Insta)"
       ],
       [
        "🎙️",
-       "Une voix",
-       "ElevenLabs · prochaine histoire (onglet Marque)"
+       "1 voix",
+       "Histoire suivante → envoie-moi l'audio"
+      ],
+      [
+       "🃏",
+       "3 cartes",
+       "D'un joueur → je fais le carrousel"
       ]
      ],
      "shoot": [
       {
        "id": "d1",
-       "title": "Écran brut (1 min)",
-       "detail": "Top Picks → un sport → un match → l'analyse"
+       "title": "Snap démo du jour",
+       "detail": "Onglet Snap démo"
       },
       {
        "id": "d2",
-       "title": "Toi à l'ordi (40 s)",
-       "detail": "Pour le format Écran + moi"
+       "title": "Voix de l'histoire suivante",
+       "detail": "Marque → Motion design"
       },
       {
        "id": "d3",
-       "title": "Voix de l'histoire suivante",
-       "detail": "Onglet Marque → Motion design"
+       "title": "3 cartes d'un joueur",
+       "detail": "Cockpit → Cartes → Télécharger"
       }
      ],
      "post": []
@@ -51,73 +51,27 @@
      "id": "snap",
      "name": "Snap démo",
      "rhythm": "TikTok (nouveaux comptes) + Instagram",
-     "how": "Légende : « Depuis quand ça existe ce truc ? 👀 »",
-     "rules": [
-      [
-       1,
-       "Filmer sur ozbstacker.io/fr?film=1, direct (pas Google)"
-      ],
-      [
-       1,
-       "Hook qui parle d'eux : « Si comme moi… »"
-      ],
-      [
-       1,
-       "Finir : « ce qui se passe en bas, c'est le plus intéressant »"
-      ],
-      [
-       1,
-       "Cacher « Top Pick SAFE » avec 👀"
-      ],
-      [
-       1,
-       "Légende courte, sans le nom du site"
-      ],
-      [
-       0,
-       "« Va sur / rends-toi sur » à l'oral"
-      ],
-      [
-       0,
-       "paris · mise · cote · bookmaker · gagner · jouer"
-      ],
-      [
-       0,
-       "« j'ai pris » · spot · concluant · « je vous montre demain »"
-      ],
-      [
-       0,
-       "Safe / Value / Fun · « réservé aux membres »"
-      ],
-      [
-       0,
-       "La page Google à l'écran"
-      ],
-      [
-       0,
-       "Ton d'alerte : « Tu dois absolument rester… »"
-      ]
-     ],
+     "how": "Prends une phrase par bloc, dis-la à ta façon",
      "steps": [
       [
        "1",
        "Hook écrit",
-       "Un des hooks ci-dessous, en Snap"
+       "Texte Snap ci-dessous"
       ],
       [
        "2",
-       "Début (oral)",
-       "« Si comme moi tu fais encore tes analyses avec ChatGPT… regarde sur quoi je suis tombé »"
+       "Début",
+       "Tu parles à eux"
       ],
       [
        "3",
-       "Milieu",
-       "Top Picks de ce soir → un sport → un match → l'analyse"
+       "Le site",
+       "Tu le montres, sans dire « va sur »"
       ],
       [
        "4",
        "Fin",
-       "« T'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant » → coupe"
+       "Tu coupes net"
       ]
      ],
      "hooks": [
@@ -133,131 +87,75 @@
       "Plutôt sympa ce truc 👀"
      ],
      "shoot": [],
-     "post": []
+     "post": [],
+     "lines": [
+      {
+       "t": "2 · Début (oral)",
+       "x": [
+        "Si comme moi tu fais encore tes analyses avec ChatGPT… regarde sur quoi je suis tombé",
+        "Si toi aussi tu passes une heure sur les stats avant un match… regarde ça",
+        "Si comme moi t'y connais rien en NBA mais que tu veux savoir ce qui va se passer ce soir… regarde",
+        "On m'a envoyé ce site hier, franchement je m'attendais à rien"
+       ]
+      },
+      {
+       "t": "3 · Le site (zoom sur la barre d'adresse)",
+       "x": [
+        "Le site, c'est celui-là",
+        "Je le tape… ozbstacker point io",
+        "Celui-là. Regarde ce qu'il sort"
+       ]
+      },
+      {
+       "t": "Milieu (pendant que tu cliques)",
+       "x": [
+        "Je clique sur les Top Picks de ce soir",
+        "Je prends la NBA",
+        "Je prends ce match",
+        "Il lance l'analyse…"
+       ]
+      },
+      {
+       "t": "4 · Fin (puis tu coupes)",
+       "x": [
+        "Et voilà : t'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant",
+        "Tout ça en 30 secondes. Je te laisse regarder en bas",
+        "Franchement, dis-moi en commentaire si tu fais encore tout à la main"
+       ]
+      },
+      {
+       "t": "Version sans parler (texte Snap en réaction)",
+       "x": [
+        "Attends quoi 😳",
+        "Depuis quand ça existe ça ??",
+        "Il m'a sorti ça en 30 sec 💀"
+       ]
+      }
+     ]
     },
     {
      "id": "split",
-     "name": "Écran + moi",
-     "rhythm": "Toi en haut · l'écran en bas · je monte",
-     "how": "Tu m'envoies l'écran brut + ta vidéo de 40 s à l'ordi. Je mets le résultat au début, j'accélère le milieu, résultat à la fin.",
-     "rules": [
-      [
-       1,
-       "Filmer sur ozbstacker.io/fr?film=1, direct (pas Google)"
-      ],
-      [
-       1,
-       "Hook qui parle d'eux : « Si comme moi… »"
-      ],
-      [
-       1,
-       "Finir : « ce qui se passe en bas, c'est le plus intéressant »"
-      ],
-      [
-       1,
-       "Cacher « Top Pick SAFE » avec 👀"
-      ],
-      [
-       1,
-       "Légende courte, sans le nom du site"
-      ],
-      [
-       0,
-       "« Va sur / rends-toi sur » à l'oral"
-      ],
-      [
-       0,
-       "paris · mise · cote · bookmaker · gagner · jouer"
-      ],
-      [
-       0,
-       "« j'ai pris » · spot · concluant · « je vous montre demain »"
-      ],
-      [
-       0,
-       "Safe / Value / Fun · « réservé aux membres »"
-      ],
-      [
-       0,
-       "La page Google à l'écran"
-      ],
-      [
-       0,
-       "Ton d'alerte : « Tu dois absolument rester… »"
-      ]
-     ],
+     "name": "Outil en action",
+     "rhythm": "Tu ne parles pas · je monte",
+     "how": "Dans l'app : Paramètres → Mode vidéo (pas le lien ?film=1). Toi à l'ordi en haut, ton écran en bas. Je mets le résultat au début et à la fin, j'accélère le milieu, avec le chrono et les étapes au milieu.",
      "steps": [
       [
        "🎥",
-       "En haut",
-       "Toi à l'ordi, 40 s, sans parler"
+       "Toi à l'ordi",
+       "40 s, sans parler"
       ],
       [
        "🖥️",
-       "En bas",
-       "Ton écran, accéléré au milieu"
+       "Ton écran",
+       "Le parcours dans l'app, mode vidéo"
       ],
       [
-       "🎯",
-       "Début et fin",
-       "Le résultat en gros"
+       "⏱️",
+       "Mon montage",
+       "Résultat · chrono + étapes · résultat"
       ]
      ],
      "shoot": [],
-     "post": []
-    },
-    {
-     "id": "yt",
-     "name": "Vidéo YouTube (1 par semaine)",
-     "rhythm": "1 vidéo longue par semaine sur ta chaîne YouTube · je la monte et j'en tire 5 petites vidéos pour ce compte",
-     "how": "Tu ne fais qu'une chose : te filmer en train de parler, puis filmer l'écran de ton ordi. Je m'occupe du reste. Étape 1 : pose ton téléphone face à toi (lumière du jour), lance la caméra et parle 6 à 10 minutes en suivant le texte ci-dessous (ouvre la tâche 1). Étape 2 : lance l'enregistrement d'écran de ton ordi (touches Windows + Alt + R) et fais la visite de l'appli en parlant, comme si tu la montrais à un pote (tâche 2). Étape 3 : envoie-moi les 2 fichiers. Je monte la vidéo YouTube et je te mets ici 5 petites vidéos prêtes à poster sur angelo.sas, sans les mots interdits sur Insta et TikTok.",
-     "shoot": [
-      {
-       "id": "yt1",
-       "title": "1. Toi face caméra (6 à 10 min)",
-       "detail": "Ouvre pour le texte à suivre.",
-       "text": "1. Qui tu es (1 min) : ton parcours, la communauté Telegram, les retours que tu recevais.\n2. Le problème (1 min) : les heures passées à tout regarder, le feeling, les tickets à 10 matchs qui ne passent jamais.\n3. Ce que fait l'outil (2 min) : tous les matchs du soir analysés, les 5 meilleurs par sport (les Top Picks), l'Indice, les stats de chaque match.\n4. Comment on vérifie (1 min) : « On suit chaque Top Pick, tous, et on s'en sert pour améliorer l'algorithme. »\n5. Ce que ce n'est pas (30 s) : ce n'est pas du 100 %, il y a des soirées compliquées. Joue toujours de façon raisonnable.\n6. Fin (30 s) : « Si ça te correspond, le lien est en bio. Ta première analyse est offerte. »"
-      },
-      {
-       "id": "yt2",
-       "title": "2. L'écran de ton ordi pendant la visite de l'appli (3 à 5 min)",
-       "detail": "Ouvre pour le parcours.",
-       "text": "Lance l'enregistrement : Windows + Alt + R. Puis, en parlant naturellement :\n1. ozbstacker.io (la page d'accueil)\n2. « Voir les Top Picks de ce soir » → Foot → un match avec « Top Picks détectés »\n3. L'analyse qui se lance, puis le résumé du match\n4. Dans l'appli : Top Picks → Safe → une fiche match (l'Indice, les 5 et 10 derniers matchs, le face-à-face)\n5. Arrête l'enregistrement : Windows + Alt + R."
-      }
-     ],
-     "post": []
-    },
-    {
-     "id": "bc",
-     "name": "Bootcamp (app)",
-     "rhythm": "4 vidéos · enregistrement d'écran + ta voix, à faire une fois",
-     "how": "Écran de l'app (PC, compte Premium, bankroll de 100 € pour que les chiffres parlent). Tu parles pendant que tu cliques. Entre crochets : ce que tu fais à l'écran. Le reste : ce que tu dis, avec tes mots. Jamais « tu vas gagner ». Envoie-moi les 4 fichiers, je les mets dans l'app.",
-     "shoot": [
-      {
-       "id": "bc1",
-       "title": "Vidéo 1 · Bienvenue (1 min 15)",
-       "detail": "Ouvre pour le texte.",
-       "text": "[Face caméra ou écran d'accueil]\n« Yo, bienvenue dans OZBSTACKER. Merci de nous faire confiance. Tu viens de faire un vrai choix : arrêter de choisir tes matchs au feeling. »\n« Je sais ce que ça fait d'ouvrir une app pleine de chiffres et de ne pas savoir par où commencer. C'est pour ça que j'ai préparé ce bootcamp. Quatre vidéos courtes. Je te montre dans l'outil, clic par clic, comment je l'utilise tous les soirs. »\n[Montre les deux espaces : Bet Radar et Bankroll]\n« Vidéo 2 : les Top Picks, pour trouver les meilleurs matchs du soir en deux minutes. Vidéo 3 : lire une analyse sans te perdre. Vidéo 4 : ton plan de mise et ton bilan. »\n« Une question, tu m'écris, je réponds. Allez, on y va. »"
-      },
-      {
-       "id": "bc2",
-       "title": "Vidéo 2 · Les Top Picks du soir (2 min)",
-       "detail": "Ouvre pour le texte.",
-       "text": "[Bet Radar → Top Picks]\n« Chaque jour, l'algorithme prend tous les matchs de foot, NBA, NHL et tennis, les analyse un par un et te garde les 5 meilleurs par sport. »\n[Clique Safe, Value, Fun]\n« Safe : les plus réguliers, cotes basses. Value : l'équilibre régularité / cote. Fun : cotes plus hautes, plus de risque, petites mises. Commence par Safe. »\n[Filtre un sport]\n« Tu filtres par sport. Reste sur ce que tu suis. »\n[Montre une ligne : sélection, heure, Indice]\n« L'Indice, c'est notre note de 0 à 100. Plus il est haut, plus les stats vont dans le même sens. Ce n'est pas une garantie, c'est un repère. »\n« Mon conseil : ne prends pas tout. Choisis-en un ou deux que tu comprends et ouvre l'analyse. »"
-      },
-      {
-       "id": "bc3",
-       "title": "Vidéo 3 · Lire une analyse en 30 secondes (2 min 15)",
-       "detail": "Ouvre pour le texte.",
-       "text": "[Clique un Top Pick]\n« Toute l'analyse est au même endroit. Je la lis dans l'ordre. »\n[Indice] « Un : l'Indice, le résumé de tout. »\n[Cases Saison, L5, L10, H2H] « Deux : Saison, 5 derniers, 10 derniers, face-à-face. 80 % en L10 = arrivé 8 fois sur les 10 derniers. Vert : souvent. Rouge : rarement. Une case rouge, je creuse avant de jouer. »\n[Graphique] « Trois : le graphique. Une barre = un match. La ligne = le seuil. Tu vois si c'est régulier. »\n[Autres marchés] « La sélection ne te plaît pas ? Tous les autres marchés sont en dessous. »\n[Ajouter à ma bankroll] « Convaincu, j'ajoute. Le ticket se remplit tout seul. Il ne reste que la mise. »"
-      },
-      {
-       "id": "bc4",
-       "title": "Vidéo 4 · Plan de mise et bilan (2 min 30)",
-       "detail": "Ouvre pour le texte.",
-       "text": "[Premier ticket : l'app demande la bankroll]\n« Mets uniquement l'argent que tu peux te permettre de perdre. Pour l'exemple, 100 €. »\n[Mise conseillée + barre Part de ton capital] « L'app te propose une mise selon ton capital et le type de pari. Orange ou rouge : tu mises trop gros. »\n[Plafond du jour] « Le plus important : le plafond du jour. Tiens-le. »\n« Le piège classique : bonne journée, le lendemain t'es en confiance, tu joues six tickets. Et tu perds le bénéfice de la veille plus ce qui restait. Ici, on joue moins, mais on joue mieux. »\n[Bankroll : courbe, puis Bilan & Biais] « Une fois par semaine, regarde ton bilan : par sport, par type de pari, par cote. Tu vois où tu es bon et où tu perds. »\n« Si un jour tu sens que tu joues trop, il y a une page jeu responsable. Bon match. »"
-      }
-     ],
      "post": []
     }
    ]
@@ -379,27 +277,6 @@
        "« Ceux de ce soir sont déjà sur ozbstacker.io » + question"
       ]
      ]
-    },
-    {
-     "id": "fw",
-     "name": "Face caméra + fenêtre",
-     "rhythm": "3 par semaine · tu filmes, je monte",
-     "how": "Comme les vidéos de référence : toi face caméra au bureau, cadré poitrine, micro-cravate, lumière du jour. Je rajoute en haut une fenêtre animée avec la liste numérotée et des captures de l'appli, et « Commente MOT » à la fin. Tu parles vite et naturel, 45-70 s. Une phrase = une idée.",
-     "shoot": [
-      {
-       "id": "fw1",
-       "title": "« 3 stats à regarder avant de choisir ton match du soir »",
-       "detail": "Hook : « Si tu regardes que la cote, tu rates tout. » 1. Les 10 derniers matchs (régularité). 2. Les 5 derniers (forme du moment). 3. Le face-à-face. Exemple concret sur un vrai match du soir. Puis : « Tout faire à la main sur 40 matchs, c'est des heures. L'appli te sort les 5 meilleurs par sport. Commente RADAR. »",
-       "text": "Si tu regardes que la cote avant de choisir ton match, tu rates tout. Voilà les 3 stats que je regarde, moi, à chaque fois.\n\nUn : les 10 derniers matchs. Pas la saison entière, les 10 derniers. Ça te dit si c'est régulier. Si ce que tu veux est arrivé 8 fois sur 10, c'est solide. 5 fois sur 10, c'est une pièce qu'on lance.\n\nDeux : les 5 derniers. Ça, c'est la forme du moment. Une équipe peut être bonne sur 10 matchs et à plat depuis deux semaines. Si les 5 derniers baissent, méfie-toi.\n\nTrois : le face-à-face. Certaines équipes bloquent toujours contre les mêmes. Regarde ce qui s'est passé les dernières fois qu'elles se sont affrontées.\n\nExemple ce soir : [montre un vrai match du soir et ses 3 chiffres].\n\nLe problème : faire ça à la main sur 40 matchs, c'est des heures. L'appli le fait sur tous les matchs du soir et te garde les 5 meilleurs par sport.\n\nCommente RADAR, je t'envoie l'accès."
-      },
-      {
-       "id": "fw3",
-       "title": "« Pourquoi ton ticket de 8 matchs ne passe jamais »",
-       "detail": "Le calcul simple : même à 80 % chacun, 8 matchs ensemble ≈ 17 %. Ce que font ceux qui durent : 1 à 3 sélections solides. Fin : les Top Picks Safe. Commente SAFE.",
-       "text": "Pourquoi ton ticket de 8 matchs ne passe jamais ? C'est des maths, et ça va te piquer.\n\nPrends 8 matchs que tu trouves très sûrs. 80 % de chances chacun. Ensemble, ton ticket a environ 17 % de chances de passer. Moins d'une fois sur cinq.\n\nChaque match que tu rajoutes, même facile, fait baisser tes chances.\n\nCeux qui durent font l'inverse : 1 à 3 sélections, mais solides. Celles où les stats vont toutes dans le même sens.\n\nC'est exactement ce que l'appli te sort chaque soir : les Top Picks Safe, les sélections les plus régulières du jour, sport par sport.\n\nCommente SAFE, je t'envoie l'accès."
-      }
-     ],
-     "post": []
     }
    ]
   }

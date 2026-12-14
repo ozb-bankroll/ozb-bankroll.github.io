@@ -67,6 +67,7 @@ function render(){
   h+='<div class="fmts">'+A.formats.map(f=>{const n=(f.shoot||[]).filter(s=>!S["s:"+s.id]).length+(f.post||[]).filter(p=>!P(p)).length;return '<button class="fm'+(f.id===fmt?' on':'')+'" data-fmt="'+f.id+'">'+esc(f.name)+' <i class="'+(n?'':'z')+'">'+n+'</i></button>'}).join("")+'</div>';
   h+='<div class="how"><b>'+esc(F.rhythm)+'</b>'+(F.how?'<p>'+esc(F.how)+'</p>':'')+'</div>';
   if(F.steps)h+='<div class="steps">'+F.steps.map(x=>'<div class="st"><i>'+esc(x[0])+'</i><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></div>').join('')+'</div>';
+  if(F.lines)h+=F.lines.map((b,bi)=>'<h3>'+esc(b.t)+'</h3><div class="list" style="margin-bottom:12px">'+b.x.map((x,i)=>'<div class="hk"><span>'+esc(x)+'</span><button class="btn" data-line="'+bi+'|'+i+'">Copier</button></div>').join('')+'</div>').join('');
   if(F.rules)h+='<h3>ANTI-BAN</h3><div class="rules">'+F.rules.map(x=>'<div class="ru '+(x[0]?'y':'n')+'">'+(x[0]?'✅':'❌')+' <span>'+esc(x[1])+'</span></div>').join('')+'</div>';
   const sh=F.shoot||[],po=F.post||[];
   let L='<h3>À TOURNER <i>'+sh.filter(s=>!S["s:"+s.id]).length+'</i></h3>';
@@ -83,13 +84,14 @@ function render(){
   h+='<div class="cols"><div>'+L+'</div><div>'+R+'</div></div>';
   document.getElementById("app").innerHTML=h;
 }
-document.addEventListener("click",e=>{const t=e.target.closest("[data-acc],[data-fmt],[data-ck],[data-open],[data-copy],[data-tab],[data-cc],[data-hook],[data-cap]");if(!t)return;
+document.addEventListener("click",e=>{const t=e.target.closest("[data-line],[data-acc],[data-fmt],[data-ck],[data-open],[data-copy],[data-tab],[data-cc],[data-hook],[data-cap]");if(!t)return;
   const A=D.accounts.find(a=>a.id===acc),F=A&&A.formats.find(f=>f.id===fmt);
   if(t.dataset.acc){acc=t.dataset.acc;fmt=null;S.acc=acc;save();return render()}
   if(t.dataset.fmt){fmt=t.dataset.fmt;S.fmt=fmt;save();return render()}
   if(t.dataset.ck){e.stopPropagation();const k=t.dataset.ck;if(k.startsWith("p:")){const p=F.post.find(x=>"p:"+x.id===k);S[k]=!P(p)}else S[k]=!S[k];save();return render()}
   if(t.dataset.open){S["o:"+t.dataset.open]=!S["o:"+t.dataset.open];save();return render()}
   if(t.dataset.copy){const s=F.shoot.find(x=>x.id===t.dataset.copy);return copy(s.text)}
+  if(t.dataset.line){const [b,i]=t.dataset.line.split('|');return copy(F.lines[+b].x[+i])}
   if(t.dataset.hook)return copy(F.hooks[+t.dataset.hook]);
   if(t.dataset.cap)return copy(F.caps[+t.dataset.cap]);
   if(t.dataset.tab){const [id,k]=t.dataset.tab.split("|");S["t:"+id]=k;save();return render()}
