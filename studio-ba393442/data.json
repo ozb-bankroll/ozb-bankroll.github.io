@@ -1,0 +1,256 @@
+{
+ "week": "Plan des 14 jours (15 → 28 déc.) : 1 écran brut + 1 voix par jour, je monte le reste",
+ "accounts": [
+  {
+   "id": "angelo",
+   "name": "Angelo",
+   "handle": "Où poster : Instagram angelo.sas + ton TikTok perso (renommé à ton nom)",
+   "formats": [
+    {
+     "id": "day",
+     "name": "📌 Chaque jour (20 min)",
+     "rhythm": "2 choses par jour, tu me les envoies, je monte et je dépose ici avec la légende",
+     "how": "1) Un enregistrement d'écran brut d'1 min sur ozbstacker.io/fr?film=1, sans parler (Top Picks → un sport → un match → l'analyse), coupe avant la zone floutée. 2) Une voix ElevenLabs (voix Victor) d'une histoire de l'onglet Marque → Motion design. TikTok ozbstacker : 1 vidéo par jour maximum, en alternant histoire et écran. Pause pendant 14 jours : Snaps démo sur TikTok, carrousels Insta, face caméra, YouTube.",
+     "shoot": [
+      {
+       "id": "day1",
+       "title": "Écran brut du jour (1 min, sans parler)",
+       "detail": "ozbstacker.io/fr?film=1 · ordi · pas de page Google"
+      },
+      {
+       "id": "day2",
+       "title": "Voix du jour (histoire)",
+       "detail": "Onglet Marque → Motion design → prends la suivante"
+      }
+     ],
+     "post": []
+    },
+    {
+     "id": "oa",
+     "name": "Écran : résultat / accéléré / résultat",
+     "rhythm": "TikTok + Instagram ozbstacker · je monte",
+     "how": "Tu m'envoies l'écran brut (onglet Chaque jour). Je mets le résultat au début, j'accélère le milieu, je remets le résultat à la fin. Pas de page Google, pas de voix « va sur », coupé avant la zone floutée, une question écrite à la fin.",
+     "shoot": [
+      {
+       "id": "oa1",
+       "title": "Top Picks foot : du Radar au match du soir",
+       "detail": "Radar foot → Top Picks → Safe → ouvre le 1er match → descends sur L5 / L10 / H2H → le graphique → « Ajouter à ma bankroll ». 40-60 s brut."
+      },
+      {
+       "id": "oa2",
+       "title": "NBA : un joueur (PRA ou points)",
+       "detail": "Top Picks → NBA → ouvre un pick joueur → les barres match par match → la ligne du seuil. 40-60 s."
+      },
+      {
+       "id": "oa3",
+       "title": "NHL : « plus de 0,5 point »",
+       "detail": "Top Picks → NHL → pick joueur → graphique → ajoute au ticket. 40-60 s."
+      }
+     ],
+     "post": []
+    },
+    {
+     "id": "snap",
+     "name": "Snap démo (Instagram angelo.sas)",
+     "rhythm": "Quand le statut d'angelo.sas est levé · pas sur TikTok ozbstacker pendant 14 jours",
+     "how": "Texte Snap sur le hook (au choix ci-dessous), puis l'oral ci-dessous, puis tu filmes l'écran de l'ordi sur ozbstacker.io/fr?film=1. Interdit : paris, parier, mise, cote, bookmaker, gagner, jouer, « j'ai pris », spot, Safe/Value/Fun, « réservé aux membres », « je vous montre demain », « va sur / rends-toi sur » à l'oral, la page Google. Légende : « Depuis quand ça existe ce truc ? 👀 », sans le nom du site.",
+     "shoot": [
+      {
+       "id": "sn1",
+       "title": "Début (oral)",
+       "detail": "Ouvre pour le texte.",
+       "text": "« Si comme moi tu fais encore tes analyses foot avec ChatGPT… arrête tout de suite. Il te sort n'importe quoi. Regarde sur quoi je suis tombé. »\n\nVariantes :\n« Si comme moi t'y connais rien en NBA mais que tu veux quand même savoir ce qui va se passer ce soir… regarde ça. »\n« Si toi aussi tu passes 1 heure sur les stats avant chaque match… regarde sur quoi je suis tombé. »"
+      },
+      {
+       "id": "sn2",
+       "title": "Milieu et fin (oral)",
+       "detail": "Ouvre pour le texte.",
+       "text": "Milieu : « Je clique sur Voir les Top Picks de ce soir. Je prends la NBA. Je prends ce match. Il lance l'analyse… »\n\nFin (coupe net juste après) : « …et voilà : t'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant. »\n\nCache « Top Pick SAFE » avec un emoji 👀 sur la dernière seconde."
+      }
+     ],
+     "post": [],
+     "hooks": [
+      "Je connais rien à la NBA et pourtant j'analyse mieux que toi 👉",
+      "3 ans que je galère et c'est maintenant que je découvre ça",
+      "Depuis quand ça existe ce truc ?",
+      "Celui qui a codé ce site vit en 2098",
+      "Ce site a 1000 ans d'avance sur toi 👉"
+     ]
+    },
+    {
+     "id": "yt",
+     "name": "Vidéo YouTube (1 par semaine)",
+     "rhythm": "En pause 14 jours · 1 vidéo longue par semaine sur ta chaîne YouTube · je la monte et j'en tire 5 petites vidéos pour ce compte",
+     "how": "Tu ne fais qu'une chose : te filmer en train de parler, puis filmer l'écran de ton ordi. Je m'occupe du reste. Étape 1 : pose ton téléphone face à toi (lumière du jour), lance la caméra et parle 6 à 10 minutes en suivant le texte ci-dessous (ouvre la tâche 1). Étape 2 : lance l'enregistrement d'écran de ton ordi (touches Windows + Alt + R) et fais la visite de l'appli en parlant, comme si tu la montrais à un pote (tâche 2). Étape 3 : envoie-moi les 2 fichiers. Je monte la vidéo YouTube et je te mets ici 5 petites vidéos prêtes à poster sur angelo.sas, sans les mots interdits sur Insta et TikTok.",
+     "shoot": [
+      {
+       "id": "yt1",
+       "title": "1. Toi face caméra (6 à 10 min)",
+       "detail": "Ouvre pour le texte à suivre.",
+       "text": "1. Qui tu es (1 min) : ton parcours, la communauté Telegram, les retours que tu recevais.\n2. Le problème (1 min) : les heures passées à tout regarder, le feeling, les tickets à 10 matchs qui ne passent jamais.\n3. Ce que fait l'outil (2 min) : tous les matchs du soir analysés, les 5 meilleurs par sport (les Top Picks), l'Indice, les stats de chaque match.\n4. Comment on vérifie (1 min) : « On suit chaque Top Pick, tous, et on s'en sert pour améliorer l'algorithme. »\n5. Ce que ce n'est pas (30 s) : ce n'est pas du 100 %, il y a des soirées compliquées. Joue toujours de façon raisonnable.\n6. Fin (30 s) : « Si ça te correspond, le lien est en bio. Ta première analyse est offerte. »"
+      },
+      {
+       "id": "yt2",
+       "title": "2. L'écran de ton ordi pendant la visite de l'appli (3 à 5 min)",
+       "detail": "Ouvre pour le parcours.",
+       "text": "Lance l'enregistrement : Windows + Alt + R. Puis, en parlant naturellement :\n1. ozbstacker.io (la page d'accueil)\n2. « Voir les Top Picks de ce soir » → Foot → un match avec « Top Picks détectés »\n3. L'analyse qui se lance, puis le résumé du match\n4. Dans l'appli : Top Picks → Safe → une fiche match (l'Indice, les 5 et 10 derniers matchs, le face-à-face)\n5. Arrête l'enregistrement : Windows + Alt + R."
+      }
+     ],
+     "post": []
+    },
+    {
+     "id": "bc",
+     "name": "Bootcamp (app)",
+     "rhythm": "En pause 14 jours · 4 vidéos · enregistrement d'écran + ta voix, à faire une fois",
+     "how": "Écran de l'app (PC, compte Premium, bankroll de 100 € pour que les chiffres parlent). Tu parles pendant que tu cliques. Entre crochets : ce que tu fais à l'écran. Le reste : ce que tu dis, avec tes mots. Jamais « tu vas gagner ». Envoie-moi les 4 fichiers, je les mets dans l'app.",
+     "shoot": [
+      {
+       "id": "bc1",
+       "title": "Vidéo 1 · Bienvenue (1 min 15)",
+       "detail": "Ouvre pour le texte.",
+       "text": "[Face caméra ou écran d'accueil]\n« Yo, bienvenue dans OZBSTACKER. Merci de nous faire confiance. Tu viens de faire un vrai choix : arrêter de choisir tes matchs au feeling. »\n« Je sais ce que ça fait d'ouvrir une app pleine de chiffres et de ne pas savoir par où commencer. C'est pour ça que j'ai préparé ce bootcamp. Quatre vidéos courtes. Je te montre dans l'outil, clic par clic, comment je l'utilise tous les soirs. »\n[Montre les deux espaces : Bet Radar et Bankroll]\n« Vidéo 2 : les Top Picks, pour trouver les meilleurs matchs du soir en deux minutes. Vidéo 3 : lire une analyse sans te perdre. Vidéo 4 : ton plan de mise et ton bilan. »\n« Une question, tu m'écris, je réponds. Allez, on y va. »"
+      },
+      {
+       "id": "bc2",
+       "title": "Vidéo 2 · Les Top Picks du soir (2 min)",
+       "detail": "Ouvre pour le texte.",
+       "text": "[Bet Radar → Top Picks]\n« Chaque jour, l'algorithme prend tous les matchs de foot, NBA, NHL et tennis, les analyse un par un et te garde les 5 meilleurs par sport. »\n[Clique Safe, Value, Fun]\n« Safe : les plus réguliers, cotes basses. Value : l'équilibre régularité / cote. Fun : cotes plus hautes, plus de risque, petites mises. Commence par Safe. »\n[Filtre un sport]\n« Tu filtres par sport. Reste sur ce que tu suis. »\n[Montre une ligne : sélection, heure, Indice]\n« L'Indice, c'est notre note de 0 à 100. Plus il est haut, plus les stats vont dans le même sens. Ce n'est pas une garantie, c'est un repère. »\n« Mon conseil : ne prends pas tout. Choisis-en un ou deux que tu comprends et ouvre l'analyse. »"
+      },
+      {
+       "id": "bc3",
+       "title": "Vidéo 3 · Lire une analyse en 30 secondes (2 min 15)",
+       "detail": "Ouvre pour le texte.",
+       "text": "[Clique un Top Pick]\n« Toute l'analyse est au même endroit. Je la lis dans l'ordre. »\n[Indice] « Un : l'Indice, le résumé de tout. »\n[Cases Saison, L5, L10, H2H] « Deux : Saison, 5 derniers, 10 derniers, face-à-face. 80 % en L10 = arrivé 8 fois sur les 10 derniers. Vert : souvent. Rouge : rarement. Une case rouge, je creuse avant de jouer. »\n[Graphique] « Trois : le graphique. Une barre = un match. La ligne = le seuil. Tu vois si c'est régulier. »\n[Autres marchés] « La sélection ne te plaît pas ? Tous les autres marchés sont en dessous. »\n[Ajouter à ma bankroll] « Convaincu, j'ajoute. Le ticket se remplit tout seul. Il ne reste que la mise. »"
+      },
+      {
+       "id": "bc4",
+       "title": "Vidéo 4 · Plan de mise et bilan (2 min 30)",
+       "detail": "Ouvre pour le texte.",
+       "text": "[Premier ticket : l'app demande la bankroll]\n« Mets uniquement l'argent que tu peux te permettre de perdre. Pour l'exemple, 100 €. »\n[Mise conseillée + barre Part de ton capital] « L'app te propose une mise selon ton capital et le type de pari. Orange ou rouge : tu mises trop gros. »\n[Plafond du jour] « Le plus important : le plafond du jour. Tiens-le. »\n« Le piège classique : bonne journée, le lendemain t'es en confiance, tu joues six tickets. Et tu perds le bénéfice de la veille plus ce qui restait. Ici, on joue moins, mais on joue mieux. »\n[Bankroll : courbe, puis Bilan & Biais] « Une fois par semaine, regarde ton bilan : par sport, par type de pari, par cote. Tu vois où tu es bon et où tu perds. »\n« Si un jour tu sens que tu joues trop, il y a une page jeu responsable. Bon match. »"
+      }
+     ],
+     "post": []
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "name": "Marque",
+   "handle": "Où poster : Instagram ozbstacker.io + TikTok ozbstacker.io + Facebook + X",
+   "formats": [
+    {
+     "id": "md",
+     "name": "Motion design",
+     "rhythm": "1 par jour · je monte tout",
+     "how": "Tu enregistres la voix ElevenLabs (voix Victor) du script suivant et tu me l'envoies. Je fais la vidéo, les sous-titres et la musique, et je la dépose ici avec ses légendes.",
+     "shoot": [
+      {
+       "id": "md3",
+       "title": "Voix : mercredi, Nadal (SURFACE)",
+       "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
+       "text": "Il n'a perdu que 4 matchs de toute sa carrière à Roland-Garros. À la fin, tu sauras quels matchs de tennis mettre sur ton ticket, et lesquels éviter.\n\nRafael Nadal sur la terre battue de Roland-Garros : 112 victoires, 4 défaites, 14 titres. Mais sur gazon, le même Nadal a perdu contre des joueurs classés au-delà de la 100e place. Même joueur. Pas le même terrain.\n\nUn joueur de tennis n'a pas un niveau. Il en a trois : sur terre, sur dur et sur gazon. Et le classement mélange les trois.\n\nDonc avant un match de tennis, fais ça.\n\nÉtape 1 : regarde sur quelle surface se joue le match ce soir. Terre, dur ou gazon.\n\nÉtape 2 : regarde les résultats des deux joueurs cette saison, sur cette surface-là seulement. Un numéro 30 qui a gagné 9 matchs sur 10 sur dur, contre un numéro 5 qui en a gagné 5 sur 10, ce n'est plus du tout le même match.\n\nÉtape 3 : regarde combien de temps chacun a joué la veille. Un joueur qui sort d'un match de 3 heures arrive souvent avec les jambes lourdes.\n\nTout ça, tu peux le faire seul, bien sûr. Mais un jour de tournoi avec 30 matchs, joueur par joueur, surface par surface, ta soirée y passe.\n\nC'est pour ça qu'on a construit une appli qui le fait pour toi : elle analyse tous les matchs du jour, surface comprise, dans tous les sports, et ne te garde que les 5 meilleures opportunités par sport.\n\nCommente SURFACE, je t'envoie l'accès."
+      },
+      {
+       "id": "md4",
+       "title": "Voix : jeudi, Buffett (CHOIX)",
+       "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
+       "text": "Le plus grand investisseur du monde donne un conseil bizarre : ne fais que 20 choix dans toute ta vie. Sur ton ticket, ce conseil change tout. Je te montre comment l'appliquer dès ce soir.\n\nWarren Buffett dit à ses élèves : imaginez une carte avec seulement 20 trous. À chaque achat, vous percez un trou. Quand la carte est pleine, c'est fini, pour toujours. Résultat : vous ne prenez plus rien au hasard. Et vous savez toujours pourquoi vous avez choisi.\n\nSur tes matchs, ça donne ça.\n\nÉtape 1 : avant de regarder les matchs, décide combien tu en prends au maximum. Par exemple : 3. Pas un de plus.\n\nÉtape 2 : pour chaque match que tu veux prendre, écris une phrase avec un chiffre qui le justifie. Par exemple : « Lyon a marqué dans ses 9 derniers matchs à domicile. » Pas de chiffre, pas de match. « Je le sens bien », ce n'est pas un chiffre.\n\nÉtape 3 : le lendemain, relis ta liste et coche ce qui est passé. Au bout d'un mois, tu sais exactement quels matchs te réussissent, et lesquels tu dois arrêter.\n\nLe plus dur, c'est l'étape 2 : trouver le bon chiffre pour chaque match. Sur 40 matchs, ça prend des heures.\n\nC'est pour ça qu'on a construit une appli qui trouve ces chiffres à ta place, sur tous les matchs du jour, dans tous les sports. Elle te garde les 5 meilleures opportunités par sport, avec le chiffre qui explique chaque choix.\n\nCommente CHOIX, je t'envoie l'accès."
+      },
+      {
+       "id": "md5",
+       "title": "Voix : vendredi, les experts (PREUVE)",
+       "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
+       "text": "Un chercheur a vérifié les prédictions de près de 300 experts pendant 20 ans. Résultat : à peine mieux que le hasard. Reste jusqu'au bout : je te montre comment trouver toi-même les meilleurs matchs du soir pour ton ticket, sans écouter personne.\n\nCe chercheur, c'est Philip Tetlock. Il a vérifié des milliers de prédictions, une par une. Les experts les plus connus, ceux qu'on voit à la télé, n'étaient pas les meilleurs. Souvent, c'étaient les plus sûrs d'eux… et ceux qui se trompaient le plus.\n\nLe consultant à la télé, le compte qui te vend « le match sûr du jour », ton pote qui le sent bien : c'est pareil.\n\nAvant d'écouter quelqu'un, fais ce test.\n\nÉtape 1 : demande à voir tous ses résultats. Ceux qui sont passés, et ceux qui ne sont pas passés.\n\nÉtape 2 : compte-les. S'il y en a moins de 100, ça ne prouve rien.\n\nÉtape 3 : vérifie qu'ils ont été postés avant les matchs. Pas après.\n\nS'il rate une seule étape, ce n'est pas une preuve. C'est de la pub.\n\nLe problème, c'est que presque personne ne passe ce test. Et vérifier toi-même chaque match du soir, ça prend des heures.\n\nC'est pour ça qu'on a construit une appli qui ne parle pas : elle montre ses chiffres. Elle analyse tous les matchs du jour, dans tous les sports, te garde les 5 meilleures opportunités par sport, et garde tout ce qu'elle a proposé, même ce qui n'est pas passé.\n\nCommente PREUVE, je t'envoie l'accès."
+      },
+      {
+       "id": "md6",
+       "title": "Voix : samedi, Rockets (NBA)",
+       "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
+       "text": "Une équipe NBA a presque arrêté un type de tir. Et ça a changé le basket pour toujours. À la fin de cette vidéo, tu sauras pourquoi tes vieux réflexes sur la NBA ruinent ton ticket.\n\nHouston, il y a quelques années. Leur directeur regarde les chiffres de chaque tir. Et il voit que le tir à mi-distance rapporte moins de points que les autres. Alors Houston ne tire presque plus que près du panier, ou à 3 points. Ils battent le record de tirs à 3 points en une saison. Et toute la NBA finit par les copier.\n\nLa leçon : en NBA, ce qui compte, c'est ce qu'un joueur fait maintenant. Pas son nom.\n\nDonc avant de choisir un joueur pour ses points, fais ça.\n\nÉtape 1 : regarde combien de minutes il a joué sur ses 5 derniers matchs. Un joueur qui faisait 36 minutes et qui n'en fait plus que 28 marquera moins. Il est moins longtemps sur le terrain, c'est tout.\n\nÉtape 2 : regarde si la star de son équipe joue ce soir. Si elle est blessée, quelqu'un doit prendre ses tirs. Souvent, c'est ton joueur.\n\nÉtape 3 : regarde combien de points l'équipe d'en face encaisse sur ses 10 derniers matchs. Contre une équipe qui prend 120 points par match, presque tout le monde marque plus que d'habitude.\n\nTu peux faire tout ça seul, évidemment. Mais certains soirs, il y a 10 matchs NBA et 200 joueurs. À la main, c'est impossible.\n\nC'est pour ça qu'on a construit une appli qui fait ce travail à ta place, joueurs compris, sur tous les matchs du jour, dans tous les sports. Elle ne te garde que les 5 meilleures opportunités par sport.\n\nCommente NBA, je t'envoie l'accès."
+      },
+      {
+       "id": "md7",
+       "title": "Voix : dimanche, le ticket de 10 matchs (CALCUL)",
+       "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
+       "text": "10 matchs. 80 % de chances chacun. Ton ticket a combien de chances de passer ? Reste jusqu'au bout : ce calcul va te faire garder moins de matchs… mais les meilleurs.\n\nImagine 10 matchs très sûrs. Chacun passe 8 fois sur 10. Tout le monde se dit : avec des matchs pareils, le ticket va passer.\n\nOn fait le calcul. Un match : 80 %. Deux matchs : 64 %. Cinq matchs : 33 %. Dix matchs : 11 %. Ton ticket « sûr » passe une fois sur dix.\n\nChaque match en plus fait baisser tes chances. Même quand il a l'air facile.\n\nAlors voilà comment faire ton ticket.\n\nÉtape 1 : pour chaque match, regarde les 10 derniers matchs. Ce que tu veux est arrivé au moins 8 fois ? Il peut rentrer. Sinon, il reste dehors.\n\nÉtape 2 : classe les matchs qui restent, du plus solide au moins solide. Le plus solide, c'est celui où c'est arrivé le plus souvent.\n\nÉtape 3 : garde les 3 premiers. Le quatrième, tu le laisses. Même s'il te fait envie.\n\nTon ticket est plus court. Mais chaque match dessus a mérité sa place.\n\nBien sûr, tu peux le faire seul. Mais vérifier ça sur tous les matchs du soir, un par un, ça prend des heures.\n\nC'est pour ça qu'on a construit une appli qui fait ce tri à ta place : elle analyse tous les matchs du jour, dans tous les sports, et ne te garde que les 5 meilleures opportunités par sport.\n\nCommente CALCUL, je t'envoie l'accès."
+      }
+     ],
+     "post": [
+      {
+       "id": "lvp",
+       "day": "Lun. 14/12",
+       "title": "Liverpool (Salah) · DATA",
+       "video": "v/liverpool-p.mp4",
+       "full": "v/liverpool.mp4",
+       "captions": {
+        "Instagram": "Liverpool a recruté Salah grâce à un docteur en physique. Sa méthode pour lire un match tient en 3 étapes : tu peux l'appliquer seul ce soir, ou laisser l'appli le faire sur tous les matchs du jour.\n\nCommente DATA, je t'envoie l'accès.",
+        "TikTok": "Liverpool a recruté Salah grâce à un physicien 🧪 Sa méthode tient en 3 étapes. Commente DATA"
+       },
+       "posted": true
+      },
+      {
+       "id": "mb",
+       "day": "Sam. 13/12",
+       "title": "Moneyball (Brad Pitt) · DATA",
+       "video": "",
+       "captions": {
+        "Instagram": "Le film avec Brad Pitt cache la meilleure façon de choisir tes matchs du soir. Tu peux l'appliquer seul… ou laisser l'appli le faire pour toi.\n\nCommente DATA, je t'envoie l'accès.",
+        "TikTok": "Le film avec Brad Pitt cache la meilleure façon de choisir tes matchs 🎬 Commente DATA, je t'envoie l'accès.",
+        "YouTube Shorts": "La méthode Moneyball appliquée à tes matchs du soir | Commente DATA",
+        "X": "Le film avec Brad Pitt cache la meilleure façon de lire un match.\n\nLa méthode tient en 3 étapes. L'appli les fait pour toi sur tous les matchs du soir.",
+        "Facebook": "Le film avec Brad Pitt cache la meilleure façon de choisir tes matchs du soir. Commente DATA, je t'envoie l'accès."
+       },
+       "full": "",
+       "note": "Vidéo pas encore récupérée : renvoie-la à Claude si tu l'as",
+       "posted": true
+      },
+      {
+       "id": "cap",
+       "day": "Lun. 14/12",
+       "title": "Capital (krach de 1929) · CAPITAL",
+       "video": "v/capital-p.mp4",
+       "captions": {
+        "Instagram": "Il a gagné 100 millions pendant le krach de 1929… puis il a tout perdu. Son erreur, beaucoup la refont sur leurs matchs chaque soir.\n\nCommente CAPITAL, je t'envoie l'accès.",
+        "TikTok": "100 millions gagnés en 1929… puis la faillite. Son erreur, tu la fais peut-être chaque soir 👀 Commente CAPITAL.",
+        "YouTube Shorts": "L'erreur qui a ruiné le roi du krach de 1929 (et tes tickets) | Commente CAPITAL",
+        "X": "Il a gagné 100 millions pendant le krach de 1929. Quelques années plus tard : faillite.\n\nSon erreur, c'est celle qu'on fait le lendemain d'une bonne soirée.",
+        "Facebook": "Il a gagné 100 millions pendant le krach de 1929… puis il a fait faillite. Son erreur, tu la fais peut-être chaque soir. Commente CAPITAL, je t'envoie l'accès."
+       },
+       "full": "v/capital.mp4",
+       "posted": true
+      }
+     ]
+    },
+    {
+     "id": "cp",
+     "name": "Cartes passées",
+     "rhythm": "Telegram (et Instagram si tu veux) · pas TikTok pendant 14 jours",
+     "how": "Le matin : Cockpit → Cartes → touche le meilleur Top Pick passé de la veille → « Partager les images » → poste les 3 images en carrousel. Légende type : « Hier soir, OZBSTACKER sortait ce Top Pick avant le match : [prono], Indice [x] %. Les stats derrière, en images 👉 » Pas de cote, pas de mise, pas de « gagné ».",
+     "shoot": [],
+     "post": []
+    },
+    {
+     "id": "fw",
+     "name": "Face caméra + fenêtre",
+     "rhythm": "En pause 14 jours · 3 par semaine · tu filmes, je monte",
+     "how": "Comme les vidéos de référence : toi face caméra au bureau, cadré poitrine, micro-cravate, lumière du jour. Je rajoute en haut une fenêtre animée avec la liste numérotée et des captures de l'appli, et « Commente MOT » à la fin. Tu parles vite et naturel, 45-70 s. Une phrase = une idée.",
+     "shoot": [
+      {
+       "id": "fw1",
+       "title": "« 3 stats à regarder avant de choisir ton match du soir »",
+       "detail": "Hook : « Si tu regardes que la cote, tu rates tout. » 1. Les 10 derniers matchs (régularité). 2. Les 5 derniers (forme du moment). 3. Le face-à-face. Exemple concret sur un vrai match du soir. Puis : « Tout faire à la main sur 40 matchs, c'est des heures. L'appli te sort les 5 meilleurs par sport. Commente RADAR. »",
+       "text": "Si tu regardes que la cote avant de choisir ton match, tu rates tout. Voilà les 3 stats que je regarde, moi, à chaque fois.\n\nUn : les 10 derniers matchs. Pas la saison entière, les 10 derniers. Ça te dit si c'est régulier. Si ce que tu veux est arrivé 8 fois sur 10, c'est solide. 5 fois sur 10, c'est une pièce qu'on lance.\n\nDeux : les 5 derniers. Ça, c'est la forme du moment. Une équipe peut être bonne sur 10 matchs et à plat depuis deux semaines. Si les 5 derniers baissent, méfie-toi.\n\nTrois : le face-à-face. Certaines équipes bloquent toujours contre les mêmes. Regarde ce qui s'est passé les dernières fois qu'elles se sont affrontées.\n\nExemple ce soir : [montre un vrai match du soir et ses 3 chiffres].\n\nLe problème : faire ça à la main sur 40 matchs, c'est des heures. L'appli le fait sur tous les matchs du soir et te garde les 5 meilleurs par sport.\n\nCommente RADAR, je t'envoie l'accès."
+      },
+      {
+       "id": "fw3",
+       "title": "« Pourquoi ton ticket de 8 matchs ne passe jamais »",
+       "detail": "Le calcul simple : même à 80 % chacun, 8 matchs ensemble ≈ 17 %. Ce que font ceux qui durent : 1 à 3 sélections solides. Fin : les Top Picks Safe. Commente SAFE.",
+       "text": "Pourquoi ton ticket de 8 matchs ne passe jamais ? C'est des maths, et ça va te piquer.\n\nPrends 8 matchs que tu trouves très sûrs. 80 % de chances chacun. Ensemble, ton ticket a environ 17 % de chances de passer. Moins d'une fois sur cinq.\n\nChaque match que tu rajoutes, même facile, fait baisser tes chances.\n\nCeux qui durent font l'inverse : 1 à 3 sélections, mais solides. Celles où les stats vont toutes dans le même sens.\n\nC'est exactement ce que l'appli te sort chaque soir : les Top Picks Safe, les sélections les plus régulières du jour, sport par sport.\n\nCommente SAFE, je t'envoie l'accès."
+      }
+     ],
+     "post": []
+    }
+   ]
+  }
+ ]
+}

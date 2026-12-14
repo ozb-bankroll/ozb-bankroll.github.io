@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>OZB Studio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 50% 110%,rgba(43,255,142,.10),transparent 70%),#0b0c0d;color:#e8e9ec;font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{max-width:860px;margin:0 auto;padding:22px 16px 60px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.logo{font-weight:800;font-size:18px;color:#fff}.logo b{color:#2bff8e}
+.week{color:#8f9299;font-size:12.5px;flex:1}
+.prog{display:flex;align-items:center;gap:8px;color:#8f9299;font-size:12px}.bar{width:110px;height:5px;border-radius:9px;background:#24262a;overflow:hidden}.bar i{display:block;height:100%;background:#2bff8e}
+.accs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.acc{padding:12px 14px;border-radius:14px;background:#141517;border:1px solid #23252a;cursor:pointer;text-align:left;color:inherit}
+.acc b{display:block;color:#fff;font-size:14px}.acc small{color:#8f9299;font-size:11.5px}
+.acc.on{background:#f4f5f6}.acc.on b{color:#0b0c0d}.acc.on small{color:#555}
+.fmts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.fm{padding:7px 12px;border-radius:999px;background:#141517;border:1px solid #2a2c31;color:#d6d7da;font-size:12.5px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.fm.on{border-color:rgba(43,255,142,.6);background:rgba(43,255,142,.08);color:#fff}
+.fm i{font-style:normal;font-size:11px;background:#2bff8e;color:#06140c;border-radius:9px;padding:0 6px;font-weight:700}.fm i.z{background:#2a2c31;color:#8f9299}
+.how{padding:12px 14px;border-radius:14px;background:#121315;border:1px solid #23252a;margin-bottom:16px}
+.how b{color:#2bff8e;font-size:12.5px;display:block;margin-bottom:4px}.how p{color:#c9cbcf;font-size:12.5px;white-space:pre-line}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.cols{grid-template-columns:1fr}.accs{grid-template-columns:1fr}}
+h3{font-size:11.5px;letter-spacing:.08em;color:#8f9299;margin:0 0 8px;display:flex;gap:6px;align-items:center}h3 i{font-style:normal;background:#24262a;color:#cfd1d5;border-radius:9px;padding:0 6px}
+.it{border-radius:12px;background:#141517;border:1px solid #23252a;margin-bottom:8px}
+.ih{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;cursor:pointer}
+.ck{width:18px;height:18px;border-radius:5px;border:1.5px solid #4a4d54;flex:none;margin-top:1px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:12px}
+.ck.on{background:#2bff8e;border-color:#2bff8e;color:#06140c}
+.ih b{display:block;color:#fff;font-size:13px}.ih small{color:#8f9299;font-size:11.5px}
+.ih .ar{margin-left:auto;color:#6c6f76}
+.ib{padding:0 12px 12px 40px;display:none}.it.open .ib{display:block}
+.ib pre{white-space:pre-wrap;font:12.5px/1.5 inherit;color:#d6d7da;background:#0f1012;border-radius:10px;padding:10px;margin-bottom:8px;font-family:inherit}
+.btn{padding:7px 12px;border-radius:9px;border:1px solid #2f3238;background:#1b1c1f;color:#e8e9ec;font-size:12px;cursor:pointer;font-weight:600}
+.btn.g{background:#2bff8e;color:#06140c;border-color:#2bff8e}
+.done .ih b{color:#8f9299;text-decoration:line-through}
+.post{border-radius:14px;background:#141517;border:1px solid #23252a;overflow:hidden;margin-bottom:10px;display:grid;grid-template-columns:150px 1fr}
+.post video{width:150px;height:100%;min-height:240px;object-fit:cover;background:#000;display:block}
+.nv{width:150px;min-height:240px;display:flex;align-items:center;justify-content:center;text-align:center;color:#6c6f76;font-size:11.5px;padding:10px;background:#0f1012}
+.pc{padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.pc .d{color:#2bff8e;font-size:11px;font-weight:700}.pc b{color:#fff;font-size:13px}
+.tabs{display:flex;flex-wrap:wrap;gap:5px}.tabs span{padding:4px 9px;border-radius:999px;background:#1f2024;border:1px solid #2a2c31;font-size:11px;cursor:pointer;color:#cfd1d5}.tabs span.on{background:#f4f5f6;color:#0b0c0d}
+.cap{background:#0f1012;border-radius:10px;padding:9px;font-size:12px;white-space:pre-line;color:#d6d7da}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.posted{border-radius:12px;background:rgba(43,255,142,.06);border:1px solid rgba(43,255,142,.25);padding:9px 12px;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.posted small{color:#2bff8e;font-size:11px;display:block}.posted b{font-size:12.5px;color:#fff}.posted .btn{margin-left:auto}
+.list{display:grid;gap:6px}.hk{background:#141517;border:1px solid #23252a;border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:center;font-size:12.5px}.hk span{flex:1}
+.empty{color:#6c6f76;font-size:12px;padding:8px 0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2bff8e;color:#06140c;font-weight:700;padding:8px 14px;border-radius:999px;font-size:12.5px;opacity:0;transition:.2s}.toast.on{opacity:1}
+</style></head><body><div class="wrap" id="app"></div><div class="toast" id="t">Copié</div>
+<script>
+let D,acc,fmt;const K="ozb-studio-state";let S={};try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const P=p=>S["p:"+p.id]===undefined?!!p.posted:!!S["p:"+p.id];
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const toast=m=>{const t=document.getElementById("t");t.textContent=m||"Copié";t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1200)};
+const copy=s=>{navigator.clipboard.writeText(s).then(()=>toast())};
+function counts(){let all=0,done=0;D.accounts.forEach(a=>a.formats.forEach(f=>{(f.shoot||[]).forEach(s=>{all++;if(S["s:"+s.id])done++});(f.post||[]).forEach(p=>{all++;if(P(p))done++})}));return[done,all]}
+function render(){
+  const A=D.accounts.find(a=>a.id===acc)||D.accounts[0];acc=A.id;const F=A.formats.find(f=>f.id===fmt)||A.formats[0];fmt=F.id;
+  const [dn,al]=counts();
+  let h='<div class="top"><div class="logo">OZB <b>Studio</b></div><div class="week">'+esc(D.week)+'</div><div class="prog">'+dn+' / '+al+' faits<div class="bar"><i style="width:'+(al?dn/al*100:0)+'%"></i></div></div></div>';
+  h+='<div class="accs">'+D.accounts.map(a=>'<button class="acc'+(a.id===acc?' on':'')+'" data-acc="'+a.id+'"><b>'+esc(a.name)+'</b><small>'+esc(a.handle)+'</small></button>').join("")+'</div>';
+  h+='<div class="fmts">'+A.formats.map(f=>{const n=(f.shoot||[]).filter(s=>!S["s:"+s.id]).length+(f.post||[]).filter(p=>!P(p)).length;return '<button class="fm'+(f.id===fmt?' on':'')+'" data-fmt="'+f.id+'">'+esc(f.name)+' <i class="'+(n?'':'z')+'">'+n+'</i></button>'}).join("")+'</div>';
+  h+='<div class="how"><b>'+esc(F.rhythm)+'</b><p>'+esc(F.how)+'</p></div>';
+  const sh=F.shoot||[],po=F.post||[];
+  let L='<h3>À TOURNER <i>'+sh.filter(s=>!S["s:"+s.id]).length+'</i></h3>';
+  if(!sh.length&&!(F.hooks||[]).length)L+='<div class="empty">Rien à tourner pour ce format.</div>';
+  sh.forEach(s=>{const on=!!S["s:"+s.id];L+='<div class="it'+(on?' done':'')+(S["o:"+s.id]?' open':'')+'"><div class="ih" data-open="'+s.id+'"><span class="ck'+(on?' on':'')+'" data-ck="s:'+s.id+'">'+(on?'✓':'')+'</span><div><b>'+esc(s.title)+'</b><small>'+esc(s.detail)+'</small></div><span class="ar">⌄</span></div>'+(s.text?'<div class="ib"><pre>'+esc(s.text)+'</pre><button class="btn" data-copy="'+s.id+'">Copier le texte</button></div>':'')+'</div>'});
+  if((F.hooks||[]).length)L+='<h3 style="margin-top:14px">HOOKS (TEXTE À L\'ÉCRAN)</h3><div class="list">'+F.hooks.map((x,i)=>'<div class="hk"><span>'+esc(x)+'</span><button class="btn" data-hook="'+i+'">Copier</button></div>').join("")+'</div>';
+  if((F.caps||[]).length)L+='<h3 style="margin-top:14px">LÉGENDES</h3><div class="list">'+F.caps.map((x,i)=>'<div class="hk"><span>'+esc(x)+'</span><button class="btn" data-cap="'+i+'">Copier</button></div>').join("")+'</div>';
+  let R='<h3>À POSTER <i>'+po.filter(p=>!P(p)).length+'</i></h3>';
+  const todo=po.filter(p=>!P(p)),done=po.filter(p=>P(p));
+  if(!todo.length)R+='<div class="empty">Rien à poster pour l\'instant.</div>';
+  todo.forEach(p=>{const pl=Object.keys(p.captions||{});const cur=S["t:"+p.id]&&pl.includes(S["t:"+p.id])?S["t:"+p.id]:pl[0];
+    R+='<div class="post">'+(p.video?'<video src="'+esc(p.video)+'" controls playsinline preload="metadata"></video>':'<div class="nv">'+esc(p.note||"Vidéo à venir")+'</div>')+'<div class="pc"><span class="d">'+esc(p.day)+'</span><b>'+esc(p.title)+'</b><div class="tabs">'+pl.map(k=>'<span class="'+(k===cur?'on':'')+'" data-tab="'+p.id+'|'+esc(k)+'">'+esc(k)+'</span>').join("")+'</div><div class="cap">'+esc((p.captions||{})[cur]||"")+'</div><div class="row"><button class="btn" data-cc="'+p.id+'">Copier la légende</button>'+(p.full?'<a class="btn" href="'+esc(p.full)+'" download>Télécharger (HD)</a>':'')+'</div><button class="btn g" data-ck="p:'+p.id+'">Marquer posté</button></div></div>'});
+  if(done.length)R+='<h3 style="margin-top:10px">POSTÉ</h3>'+done.map(p=>'<div class="posted"><div><small>'+esc(p.day)+'</small><b>'+esc(p.title)+'</b></div><button class="btn" data-ck="p:'+p.id+'">Posté ✓ (annuler)</button></div>').join("");
+  h+='<div class="cols"><div>'+L+'</div><div>'+R+'</div></div>';
+  document.getElementById("app").innerHTML=h;
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-acc],[data-fmt],[data-ck],[data-open],[data-copy],[data-tab],[data-cc],[data-hook],[data-cap]");if(!t)return;
+  const A=D.accounts.find(a=>a.id===acc),F=A&&A.formats.find(f=>f.id===fmt);
+  if(t.dataset.acc){acc=t.dataset.acc;fmt=null;S.acc=acc;save();return render()}
+  if(t.dataset.fmt){fmt=t.dataset.fmt;S.fmt=fmt;save();return render()}
+  if(t.dataset.ck){e.stopPropagation();const k=t.dataset.ck;if(k.startsWith("p:")){const p=F.post.find(x=>"p:"+x.id===k);S[k]=!P(p)}else S[k]=!S[k];save();return render()}
+  if(t.dataset.open){S["o:"+t.dataset.open]=!S["o:"+t.dataset.open];save();return render()}
+  if(t.dataset.copy){const s=F.shoot.find(x=>x.id===t.dataset.copy);return copy(s.text)}
+  if(t.dataset.hook)return copy(F.hooks[+t.dataset.hook]);
+  if(t.dataset.cap)return copy(F.caps[+t.dataset.cap]);
+  if(t.dataset.tab){const [id,k]=t.dataset.tab.split("|");S["t:"+id]=k;save();return render()}
+  if(t.dataset.cc){const p=F.post.find(x=>x.id===t.dataset.cc);const k=S["t:"+p.id]||Object.keys(p.captions)[0];return copy(p.captions[k])}
+});
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{D=d;acc=S.acc;fmt=S.fmt;render()});
+</script></body></html>
