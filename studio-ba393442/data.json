@@ -1,5 +1,5 @@
 {
- "week": "Plan des 14 jours (15 → 28 déc.) : 1 écran brut + 1 voix par jour, je monte le reste",
+ "week": "Acquisition à fond : tu filmes, j'envoie les montages ici, tu postes",
  "accounts": [
   {
    "id": "angelo",
@@ -8,79 +8,208 @@
    "formats": [
     {
      "id": "day",
-     "name": "📌 Chaque jour (20 min)",
-     "rhythm": "2 choses par jour, tu me les envoies, je monte et je dépose ici avec la légende",
-     "how": "1) Un enregistrement d'écran brut d'1 min sur ozbstacker.io/fr?film=1, sans parler (Top Picks → un sport → un match → l'analyse), coupe avant la zone floutée. 2) Une voix ElevenLabs (voix Victor) d'une histoire de l'onglet Marque → Motion design. TikTok ozbstacker : 1 vidéo par jour maximum, en alternant histoire et écran. Pause pendant 14 jours : Snaps démo sur TikTok, carrousels Insta, face caméra, YouTube.",
-     "shoot": [
-      {
-       "id": "day1",
-       "title": "Écran brut du jour (1 min, sans parler)",
-       "detail": "ozbstacker.io/fr?film=1 · ordi · pas de page Google"
-      },
-      {
-       "id": "day2",
-       "title": "Voix du jour (histoire)",
-       "detail": "Onglet Marque → Motion design → prends la suivante"
-      }
+     "name": "📌 Aujourd'hui",
+     "rhythm": "À filmer, puis tu m'envoies tout",
+     "how": "",
+     "steps": [
+      [
+       "🖥️",
+       "Écran brut",
+       "1 min · ozbstacker.io/fr?film=1 · sans parler"
+      ],
+      [
+       "🎥",
+       "Toi à l'ordi",
+       "40 s · téléphone posé, tu cliques, sans parler"
+      ],
+      [
+       "🎙️",
+       "Une voix",
+       "ElevenLabs · prochaine histoire (onglet Marque)"
+      ]
      ],
-     "post": []
-    },
-    {
-     "id": "oa",
-     "name": "Écran : résultat / accéléré / résultat",
-     "rhythm": "TikTok + Instagram ozbstacker · je monte",
-     "how": "Tu m'envoies l'écran brut (onglet Chaque jour). Je mets le résultat au début, j'accélère le milieu, je remets le résultat à la fin. Pas de page Google, pas de voix « va sur », coupé avant la zone floutée, une question écrite à la fin.",
      "shoot": [
       {
-       "id": "oa1",
-       "title": "Top Picks foot : du Radar au match du soir",
-       "detail": "Radar foot → Top Picks → Safe → ouvre le 1er match → descends sur L5 / L10 / H2H → le graphique → « Ajouter à ma bankroll ». 40-60 s brut."
+       "id": "d1",
+       "title": "Écran brut (1 min)",
+       "detail": "Top Picks → un sport → un match → l'analyse"
       },
       {
-       "id": "oa2",
-       "title": "NBA : un joueur (PRA ou points)",
-       "detail": "Top Picks → NBA → ouvre un pick joueur → les barres match par match → la ligne du seuil. 40-60 s."
+       "id": "d2",
+       "title": "Toi à l'ordi (40 s)",
+       "detail": "Pour le format Écran + moi"
       },
       {
-       "id": "oa3",
-       "title": "NHL : « plus de 0,5 point »",
-       "detail": "Top Picks → NHL → pick joueur → graphique → ajoute au ticket. 40-60 s."
+       "id": "d3",
+       "title": "Voix de l'histoire suivante",
+       "detail": "Onglet Marque → Motion design"
       }
      ],
      "post": []
     },
     {
      "id": "snap",
-     "name": "Snap démo (Instagram angelo.sas)",
-     "rhythm": "Quand le statut d'angelo.sas est levé · pas sur TikTok ozbstacker pendant 14 jours",
-     "how": "Texte Snap sur le hook (au choix ci-dessous), puis l'oral ci-dessous, puis tu filmes l'écran de l'ordi sur ozbstacker.io/fr?film=1. Interdit : paris, parier, mise, cote, bookmaker, gagner, jouer, « j'ai pris », spot, Safe/Value/Fun, « réservé aux membres », « je vous montre demain », « va sur / rends-toi sur » à l'oral, la page Google. Légende : « Depuis quand ça existe ce truc ? 👀 », sans le nom du site.",
-     "shoot": [
-      {
-       "id": "sn1",
-       "title": "Début (oral)",
-       "detail": "Ouvre pour le texte.",
-       "text": "« Si comme moi tu fais encore tes analyses foot avec ChatGPT… arrête tout de suite. Il te sort n'importe quoi. Regarde sur quoi je suis tombé. »\n\nVariantes :\n« Si comme moi t'y connais rien en NBA mais que tu veux quand même savoir ce qui va se passer ce soir… regarde ça. »\n« Si toi aussi tu passes 1 heure sur les stats avant chaque match… regarde sur quoi je suis tombé. »"
-      },
-      {
-       "id": "sn2",
-       "title": "Milieu et fin (oral)",
-       "detail": "Ouvre pour le texte.",
-       "text": "Milieu : « Je clique sur Voir les Top Picks de ce soir. Je prends la NBA. Je prends ce match. Il lance l'analyse… »\n\nFin (coupe net juste après) : « …et voilà : t'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant. »\n\nCache « Top Pick SAFE » avec un emoji 👀 sur la dernière seconde."
-      }
+     "name": "Snap démo",
+     "rhythm": "TikTok (nouveaux comptes) + Instagram",
+     "how": "Légende : « Depuis quand ça existe ce truc ? 👀 »",
+     "rules": [
+      [
+       1,
+       "Filmer sur ozbstacker.io/fr?film=1, direct (pas Google)"
+      ],
+      [
+       1,
+       "Hook qui parle d'eux : « Si comme moi… »"
+      ],
+      [
+       1,
+       "Finir : « ce qui se passe en bas, c'est le plus intéressant »"
+      ],
+      [
+       1,
+       "Cacher « Top Pick SAFE » avec 👀"
+      ],
+      [
+       1,
+       "Légende courte, sans le nom du site"
+      ],
+      [
+       0,
+       "« Va sur / rends-toi sur » à l'oral"
+      ],
+      [
+       0,
+       "paris · mise · cote · bookmaker · gagner · jouer"
+      ],
+      [
+       0,
+       "« j'ai pris » · spot · concluant · « je vous montre demain »"
+      ],
+      [
+       0,
+       "Safe / Value / Fun · « réservé aux membres »"
+      ],
+      [
+       0,
+       "La page Google à l'écran"
+      ],
+      [
+       0,
+       "Ton d'alerte : « Tu dois absolument rester… »"
+      ]
      ],
-     "post": [],
+     "steps": [
+      [
+       "1",
+       "Hook écrit",
+       "Un des hooks ci-dessous, en Snap"
+      ],
+      [
+       "2",
+       "Début (oral)",
+       "« Si comme moi tu fais encore tes analyses avec ChatGPT… regarde sur quoi je suis tombé »"
+      ],
+      [
+       "3",
+       "Milieu",
+       "Top Picks de ce soir → un sport → un match → l'analyse"
+      ],
+      [
+       "4",
+       "Fin",
+       "« T'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant » → coupe"
+      ]
+     ],
      "hooks": [
       "Je connais rien à la NBA et pourtant j'analyse mieux que toi 👉",
       "3 ans que je galère et c'est maintenant que je découvre ça",
       "Depuis quand ça existe ce truc ?",
       "Celui qui a codé ce site vit en 2098",
       "Ce site a 1000 ans d'avance sur toi 👉"
-     ]
+     ],
+     "caps": [
+      "Depuis quand ça existe ce truc ? 👀",
+      "Personne en parle de ça 🤫",
+      "Plutôt sympa ce truc 👀"
+     ],
+     "shoot": [],
+     "post": []
+    },
+    {
+     "id": "split",
+     "name": "Écran + moi",
+     "rhythm": "Toi en haut · l'écran en bas · je monte",
+     "how": "Tu m'envoies l'écran brut + ta vidéo de 40 s à l'ordi. Je mets le résultat au début, j'accélère le milieu, résultat à la fin.",
+     "rules": [
+      [
+       1,
+       "Filmer sur ozbstacker.io/fr?film=1, direct (pas Google)"
+      ],
+      [
+       1,
+       "Hook qui parle d'eux : « Si comme moi… »"
+      ],
+      [
+       1,
+       "Finir : « ce qui se passe en bas, c'est le plus intéressant »"
+      ],
+      [
+       1,
+       "Cacher « Top Pick SAFE » avec 👀"
+      ],
+      [
+       1,
+       "Légende courte, sans le nom du site"
+      ],
+      [
+       0,
+       "« Va sur / rends-toi sur » à l'oral"
+      ],
+      [
+       0,
+       "paris · mise · cote · bookmaker · gagner · jouer"
+      ],
+      [
+       0,
+       "« j'ai pris » · spot · concluant · « je vous montre demain »"
+      ],
+      [
+       0,
+       "Safe / Value / Fun · « réservé aux membres »"
+      ],
+      [
+       0,
+       "La page Google à l'écran"
+      ],
+      [
+       0,
+       "Ton d'alerte : « Tu dois absolument rester… »"
+      ]
+     ],
+     "steps": [
+      [
+       "🎥",
+       "En haut",
+       "Toi à l'ordi, 40 s, sans parler"
+      ],
+      [
+       "🖥️",
+       "En bas",
+       "Ton écran, accéléré au milieu"
+      ],
+      [
+       "🎯",
+       "Début et fin",
+       "Le résultat en gros"
+      ]
+     ],
+     "shoot": [],
+     "post": []
     },
     {
      "id": "yt",
      "name": "Vidéo YouTube (1 par semaine)",
-     "rhythm": "En pause 14 jours · 1 vidéo longue par semaine sur ta chaîne YouTube · je la monte et j'en tire 5 petites vidéos pour ce compte",
+     "rhythm": "1 vidéo longue par semaine sur ta chaîne YouTube · je la monte et j'en tire 5 petites vidéos pour ce compte",
      "how": "Tu ne fais qu'une chose : te filmer en train de parler, puis filmer l'écran de ton ordi. Je m'occupe du reste. Étape 1 : pose ton téléphone face à toi (lumière du jour), lance la caméra et parle 6 à 10 minutes en suivant le texte ci-dessous (ouvre la tâche 1). Étape 2 : lance l'enregistrement d'écran de ton ordi (touches Windows + Alt + R) et fais la visite de l'appli en parlant, comme si tu la montrais à un pote (tâche 2). Étape 3 : envoie-moi les 2 fichiers. Je monte la vidéo YouTube et je te mets ici 5 petites vidéos prêtes à poster sur angelo.sas, sans les mots interdits sur Insta et TikTok.",
      "shoot": [
       {
@@ -101,7 +230,7 @@
     {
      "id": "bc",
      "name": "Bootcamp (app)",
-     "rhythm": "En pause 14 jours · 4 vidéos · enregistrement d'écran + ta voix, à faire une fois",
+     "rhythm": "4 vidéos · enregistrement d'écran + ta voix, à faire une fois",
      "how": "Écran de l'app (PC, compte Premium, bankroll de 100 € pour que les chiffres parlent). Tu parles pendant que tu cliques. Entre crochets : ce que tu fais à l'écran. Le reste : ce que tu dis, avec tes mots. Jamais « tu vas gagner ». Envoie-moi les 4 fichiers, je les mets dans l'app.",
      "shoot": [
       {
@@ -142,7 +271,7 @@
      "id": "md",
      "name": "Motion design",
      "rhythm": "1 par jour · je monte tout",
-     "how": "Tu enregistres la voix ElevenLabs (voix Victor) du script suivant et tu me l'envoies. Je fais la vidéo, les sous-titres et la musique, et je la dépose ici avec ses légendes.",
+     "how": "Copie le texte → ElevenLabs (voix Victor) → envoie-moi l'audio",
      "shoot": [
       {
        "id": "md3",
@@ -223,16 +352,38 @@
     },
     {
      "id": "cp",
-     "name": "Cartes passées",
-     "rhythm": "Telegram (et Instagram si tu veux) · pas TikTok pendant 14 jours",
-     "how": "Le matin : Cockpit → Cartes → touche le meilleur Top Pick passé de la veille → « Partager les images » → poste les 3 images en carrousel. Légende type : « Hier soir, OZBSTACKER sortait ce Top Pick avant le match : [prono], Indice [x] %. Les stats derrière, en images 👉 » Pas de cote, pas de mise, pas de « gagné ».",
+     "name": "Carrousels",
+     "rhythm": "Instagram + TikTok ozbstacker + Telegram",
+     "how": "Envoie-moi les 3 cartes d'un joueur (Cockpit → Cartes → Télécharger). Je fais le carrousel.",
      "shoot": [],
-     "post": []
+     "post": [],
+     "steps": [
+      [
+       "1",
+       "Couverture",
+       "Grosse accroche + la carte"
+      ],
+      [
+       "2",
+       "Tweets courts",
+       "1 idée, 12 mots max"
+      ],
+      [
+       "3",
+       "Images",
+       "Carte annotée + éventail des 3 cartes"
+      ],
+      [
+       "4",
+       "Fin",
+       "« Ceux de ce soir sont déjà sur ozbstacker.io » + question"
+      ]
+     ]
     },
     {
      "id": "fw",
      "name": "Face caméra + fenêtre",
-     "rhythm": "En pause 14 jours · 3 par semaine · tu filmes, je monte",
+     "rhythm": "3 par semaine · tu filmes, je monte",
      "how": "Comme les vidéos de référence : toi face caméra au bureau, cadré poitrine, micro-cravate, lumière du jour. Je rajoute en haut une fenêtre animée avec la liste numérotée et des captures de l'appli, et « Commente MOT » à la fin. Tu parles vite et naturel, 45-70 s. Une phrase = une idée.",
      "shoot": [
       {

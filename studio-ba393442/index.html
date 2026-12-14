@@ -46,6 +46,10 @@ h3{font-size:11.5px;letter-spacing:.08em;color:#8f9299;margin:0 0 8px;display:fl
 .list{display:grid;gap:6px}.hk{background:#141517;border:1px solid #23252a;border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:center;font-size:12.5px}.hk span{flex:1}
 .empty{color:#6c6f76;font-size:12px;padding:8px 0}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2bff8e;color:#06140c;font-weight:700;padding:8px 14px;border-radius:999px;font-size:12.5px;opacity:0;transition:.2s}.toast.on{opacity:1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}
+.st{background:#141517;border:1px solid #23252a;border-radius:14px;padding:12px}.st i{font-style:normal;font-size:20px;display:block;margin-bottom:6px;color:#2bff8e;font-weight:800}.st b{display:block;color:#fff;font-size:13px}.st small{color:#8f9299;font-size:11.5px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px}@media(max-width:720px){.rules{grid-template-columns:1fr}}
+.ru{border-radius:10px;padding:7px 10px;font-size:12px;display:flex;gap:7px}.ru.y{background:rgba(43,255,142,.07);border:1px solid rgba(43,255,142,.25)}.ru.n{background:rgba(229,72,77,.08);border:1px solid rgba(229,72,77,.3)}
 </style></head><body><div class="wrap" id="app"></div><div class="toast" id="t">Copié</div>
 <script>
 let D,acc,fmt;const K="ozb-studio-state";let S={};try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
@@ -61,10 +65,12 @@ function render(){
   let h='<div class="top"><div class="logo">OZB <b>Studio</b></div><div class="week">'+esc(D.week)+'</div><div class="prog">'+dn+' / '+al+' faits<div class="bar"><i style="width:'+(al?dn/al*100:0)+'%"></i></div></div></div>';
   h+='<div class="accs">'+D.accounts.map(a=>'<button class="acc'+(a.id===acc?' on':'')+'" data-acc="'+a.id+'"><b>'+esc(a.name)+'</b><small>'+esc(a.handle)+'</small></button>').join("")+'</div>';
   h+='<div class="fmts">'+A.formats.map(f=>{const n=(f.shoot||[]).filter(s=>!S["s:"+s.id]).length+(f.post||[]).filter(p=>!P(p)).length;return '<button class="fm'+(f.id===fmt?' on':'')+'" data-fmt="'+f.id+'">'+esc(f.name)+' <i class="'+(n?'':'z')+'">'+n+'</i></button>'}).join("")+'</div>';
-  h+='<div class="how"><b>'+esc(F.rhythm)+'</b><p>'+esc(F.how)+'</p></div>';
+  h+='<div class="how"><b>'+esc(F.rhythm)+'</b>'+(F.how?'<p>'+esc(F.how)+'</p>':'')+'</div>';
+  if(F.steps)h+='<div class="steps">'+F.steps.map(x=>'<div class="st"><i>'+esc(x[0])+'</i><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></div>').join('')+'</div>';
+  if(F.rules)h+='<h3>ANTI-BAN</h3><div class="rules">'+F.rules.map(x=>'<div class="ru '+(x[0]?'y':'n')+'">'+(x[0]?'✅':'❌')+' <span>'+esc(x[1])+'</span></div>').join('')+'</div>';
   const sh=F.shoot||[],po=F.post||[];
   let L='<h3>À TOURNER <i>'+sh.filter(s=>!S["s:"+s.id]).length+'</i></h3>';
-  if(!sh.length&&!(F.hooks||[]).length)L+='<div class="empty">Rien à tourner pour ce format.</div>';
+  if(!sh.length&&!(F.hooks||[]).length&&!F.steps)L+='<div class="empty">Rien à tourner pour ce format.</div>';
   sh.forEach(s=>{const on=!!S["s:"+s.id];L+='<div class="it'+(on?' done':'')+(S["o:"+s.id]?' open':'')+'"><div class="ih" data-open="'+s.id+'"><span class="ck'+(on?' on':'')+'" data-ck="s:'+s.id+'">'+(on?'✓':'')+'</span><div><b>'+esc(s.title)+'</b><small>'+esc(s.detail)+'</small></div><span class="ar">⌄</span></div>'+(s.text?'<div class="ib"><pre>'+esc(s.text)+'</pre><button class="btn" data-copy="'+s.id+'">Copier le texte</button></div>':'')+'</div>'});
   if((F.hooks||[]).length)L+='<h3 style="margin-top:14px">HOOKS (TEXTE À L\'ÉCRAN)</h3><div class="list">'+F.hooks.map((x,i)=>'<div class="hk"><span>'+esc(x)+'</span><button class="btn" data-hook="'+i+'">Copier</button></div>').join("")+'</div>';
   if((F.caps||[]).length)L+='<h3 style="margin-top:14px">LÉGENDES</h3><div class="list">'+F.caps.map((x,i)=>'<div class="hk"><span>'+esc(x)+'</span><button class="btn" data-cap="'+i+'">Copier</button></div>').join("")+'</div>';
