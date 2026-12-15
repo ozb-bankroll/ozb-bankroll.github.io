@@ -1,5 +1,5 @@
 {
- "week": "Plan : 2 comptes × 2 formats · 2 posts/jour par compte",
+ "week": "Aujourd'hui : veille ✓ · Snap · Outil en action · Nadal · Face caméra #1",
  "accounts": [
   {
    "id": "angelo",
@@ -37,22 +37,27 @@
       {
        "id": "d1",
        "title": "Snap démo du jour",
-       "detail": "Onglet Snap démo · angelo.sas"
+       "detail": "Onglet Snap démo · nouvelles phrases · angelo.sas"
       },
       {
        "id": "d2",
-       "title": "Outil en action",
+       "title": "Outil en action #1",
        "detail": "Onglet Outil en action · angelo.sas"
       },
       {
        "id": "d3",
-       "title": "Voix du motion design",
+       "title": "Voix Nadal (SURFACE)",
        "detail": "Marque → Motion design · ozbstacker.io"
       },
       {
        "id": "d4",
-       "title": "Face caméra du jour",
-       "detail": "Marque → Motion design + toi · ozbstacker.io"
+       "title": "Face caméra #1 (POURQUOI)",
+       "detail": "Marque → Motion design + toi · micro-cravate"
+      },
+      {
+       "id": "d5",
+       "title": "Veille : 10 TikTok de parieurs",
+       "detail": "Ajoute-les dans l'onglet Veille vidéos du tableau, avec les mots des commentaires"
       }
      ],
      "post": []
@@ -61,7 +66,7 @@
      "id": "snap",
      "name": "Snap démo",
      "rhythm": "1 par jour · angelo.sas (TikTok + Instagram)",
-     "how": "2 secondes à faire. Jamais le nom du site à l'oral, aucun mot interdit.",
+     "how": "2 secondes à faire. Anti-ban : Mode vidéo activé, écran filmé au téléphone, montre les stats d'un joueur ou d'un match (pas l'écran des marchés), jamais le nom du site à l'oral, aucun mot interdit",
      "steps": [
       [
        "1",
@@ -100,29 +105,27 @@
      "post": [],
      "lines": [
       {
-       "t": "2 · Début (oral)",
+       "t": "Début (oral) · tiré de la veille du 15/12",
        "x": [
-        "Si comme moi tu fais encore tes analyses avec ChatGPT… regarde sur quoi je suis tombé",
-        "Si toi aussi tu passes une heure sur les stats avant un match… regarde ça",
-        "Si comme moi t'y connais rien en NBA mais que tu veux savoir ce qui va se passer ce soir… regarde",
-        "On m'a envoyé ce site hier, franchement je m'attendais à rien"
+        "Si tu choisis encore tes matchs sans savoir pourquoi… regarde ça",
+        "Si tu suis les pronos des autres sans rien comprendre… regarde ce que j'ai trouvé",
+        "Si tu demandes encore à ChatGPT qui gagne ce soir… il connaît même pas les stats de ce soir. Regarde"
        ]
       },
       {
        "t": "Milieu (pendant que tu cliques)",
        "x": [
-        "Je clique sur les Top Picks de ce soir",
         "Je prends la NBA",
-        "Je prends ce match",
-        "Il lance l'analyse…"
+        "Je prends ce joueur",
+        "Regarde : ses 10 derniers matchs",
+        "Et là il m'explique pourquoi"
        ]
       },
       {
-       "t": "4 · Fin (puis tu coupes)",
+       "t": "Fin (puis tu coupes)",
        "x": [
-        "Et voilà : t'as l'analyse de ton match, tous les marchés. Et ce qui se passe en bas, c'est le plus intéressant",
-        "Tout ça en 30 secondes. Je te laisse regarder en bas",
-        "Franchement, dis-moi en commentaire si tu fais encore tout à la main"
+        "Le pourquoi de chaque match, en 30 secondes",
+        "Dis-moi en commentaire quel match je regarde demain"
        ]
       },
       {
@@ -157,8 +160,38 @@
        "Résultat · chrono + étapes · résultat"
       ]
      ],
-     "shoot": [],
-     "post": []
+     "shoot": [
+      {
+       "id": "oa1",
+       "title": "Tournage Outil en action #1",
+       "detail": "40 s sans parler · toi à l'ordi + écran en Mode vidéo · envoie-moi les 2 vidéos"
+      }
+     ],
+     "post": [],
+     "lines": [
+      {
+       "t": "Texte à l'écran · début (le résultat)",
+       "x": [
+        "Tous les matchs NBA de ce soir analysés en 30 s ⏱️",
+        "Pas juste qui, mais pourquoi 👇"
+       ]
+      },
+      {
+       "t": "Étapes au milieu (accéléré + chrono)",
+       "x": [
+        "1 · Je choisis le sport",
+        "2 · Il analyse tous les matchs du soir",
+        "3 · Le pourquoi de chaque lecture"
+       ]
+      },
+      {
+       "t": "Texte à l'écran · fin",
+       "x": [
+        "5 lectures, chacune avec son chiffre",
+        "Quel match on regarde demain ?"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -175,7 +208,7 @@
      "shoot": [
       {
        "id": "md3",
-       "title": "Voix : mercredi, Nadal (SURFACE)",
+       "title": "Voix du jour : Nadal (SURFACE) · à faire aujourd'hui",
        "detail": "ElevenLabs, voix Victor. Copie le texte, colle, génère, envoie-moi le fichier.",
        "text": "Il n'a perdu que 4 matchs de toute sa carrière à Roland-Garros. À la fin, tu sauras quels matchs de tennis mettre sur ton ticket, et lesquels éviter.\n\nRafael Nadal sur la terre battue de Roland-Garros : 112 victoires, 4 défaites, 14 titres. Mais sur gazon, le même Nadal a perdu contre des joueurs classés au-delà de la 100e place. Même joueur. Pas le même terrain.\n\nUn joueur de tennis n'a pas un niveau. Il en a trois : sur terre, sur dur et sur gazon. Et le classement mélange les trois.\n\nDonc avant un match de tennis, fais ça.\n\nÉtape 1 : regarde sur quelle surface se joue le match ce soir. Terre, dur ou gazon.\n\nÉtape 2 : regarde les résultats des deux joueurs cette saison, sur cette surface-là seulement. Un numéro 30 qui a gagné 9 matchs sur 10 sur dur, contre un numéro 5 qui en a gagné 5 sur 10, ce n'est plus du tout le même match.\n\nÉtape 3 : regarde combien de temps chacun a joué la veille. Un joueur qui sort d'un match de 3 heures arrive souvent avec les jambes lourdes.\n\nTout ça, tu peux le faire seul, bien sûr. Mais un jour de tournoi avec 30 matchs, joueur par joueur, surface par surface, ta soirée y passe.\n\nC'est pour ça qu'on a construit une appli qui le fait pour toi : elle analyse tous les matchs du jour, surface comprise, dans tous les sports, et ne te garde que les 5 meilleures opportunités par sport.\n\nCommente SURFACE, je t'envoie l'accès."
       },
@@ -253,7 +286,7 @@
      "id": "mdf",
      "name": "Motion design + toi",
      "rhythm": "1 par jour · ozbstacker.io · toi à l'écran + motion design",
-     "how": "Script écrit à la main, à partir d'un problème réel des parieurs (veille). Tu te filmes face caméra en lisant le script, je pose le motion design par-dessus, même charte que d'habitude.",
+     "how": "Micro-cravate. Tu lis le script face caméra, phrase par phrase (tu peux couper entre les phrases, je monte). Lumière face à toi, fond rangé. Je pose le motion design par-dessus, même charte que d'habitude",
      "steps": [
       [
        "1",
@@ -276,7 +309,14 @@
        "Je mets le motion design"
       ]
      ],
-     "shoot": [],
+     "shoot": [
+      {
+       "id": "mdf1",
+       "title": "Face caméra #1 : les 3 questions (POURQUOI)",
+       "detail": "≈ 40 s · douleurs de la veille : « pas d'explication » + méfiance envers les pronos des autres",
+       "text": "Avant de suivre le prono de quelqu'un, pose-lui ces 3 questions. S'il ne sait pas répondre, passe ton chemin.\n\nQuestion 1 : montre-moi aussi ceux qui ne sont pas passés. Un historique où tout est vert, c'est un historique où on a effacé le rouge. Personne ne valide tout.\n\nQuestion 2 : pourquoi ce match ? Pas « je le sens bien ». Un chiffre. Par exemple : ce joueur a dépassé 20 points dans 8 de ses 10 derniers matchs.\n\nQuestion 3 : sur combien de matchs ? Trois bons soirs d'affilée, ça ne prouve rien. Ça se regarde sur des mois.\n\nLe problème, c'est que trouver ce chiffre pour chaque match, ça prend des heures.\n\nAlors on a construit un outil qui le fait pour toi : pour chaque match du soir, il te montre le chiffre qui explique la lecture.\n\nCommente POURQUOI, je t'envoie l'accès."
+      }
+     ],
      "post": []
     }
    ]
