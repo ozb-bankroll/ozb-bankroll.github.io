@@ -1,10 +1,10 @@
 {
- "week": "Focus : Snap démo · Motion design · Carrousels",
+ "week": "Plan : 2 comptes × 2 formats · 2 posts/jour par compte",
  "accounts": [
   {
    "id": "angelo",
    "name": "Angelo",
-   "handle": "Où poster : Instagram angelo.sas + ton TikTok perso (renommé à ton nom)",
+   "handle": "angelo.sas · TikTok + Instagram · toi comme créateur qui teste l'outil",
    "formats": [
     {
      "id": "day",
@@ -15,34 +15,44 @@
       [
        "📱",
        "Snap démo",
-       "Tourne, poste (TikTok + Insta)"
+       "angelo.sas (TikTok + Insta)"
+      ],
+      [
+       "💻",
+       "Outil en action",
+       "Tu te filmes à l'ordi → je monte"
       ],
       [
        "🎙️",
-       "1 voix",
-       "Histoire suivante → envoie-moi l'audio"
+       "Voix motion design",
+       "Copie le texte → envoie-moi l'audio"
       ],
       [
-       "🃏",
-       "3 cartes",
-       "D'un joueur → je fais le carrousel"
+       "🎥",
+       "Face caméra",
+       "Tu lis le script → je mets le motion design"
       ]
      ],
      "shoot": [
       {
        "id": "d1",
        "title": "Snap démo du jour",
-       "detail": "Onglet Snap démo"
+       "detail": "Onglet Snap démo · angelo.sas"
       },
       {
        "id": "d2",
-       "title": "Voix de l'histoire suivante",
-       "detail": "Marque → Motion design"
+       "title": "Outil en action",
+       "detail": "Onglet Outil en action · angelo.sas"
       },
       {
        "id": "d3",
-       "title": "3 cartes d'un joueur",
-       "detail": "Cockpit → Cartes → Télécharger"
+       "title": "Voix du motion design",
+       "detail": "Marque → Motion design · ozbstacker.io"
+      },
+      {
+       "id": "d4",
+       "title": "Face caméra du jour",
+       "detail": "Marque → Motion design + toi · ozbstacker.io"
       }
      ],
      "post": []
@@ -50,8 +60,8 @@
     {
      "id": "snap",
      "name": "Snap démo",
-     "rhythm": "TikTok (nouveaux comptes) + Instagram",
-     "how": "Phrases provisoires : je les refais d'après les comptes SaaS qui cartonnent (Trend SaaS, crediacreation)",
+     "rhythm": "1 par jour · angelo.sas (TikTok + Instagram)",
+     "how": "2 secondes à faire. Jamais le nom du site à l'oral, aucun mot interdit.",
      "steps": [
       [
        "1",
@@ -128,7 +138,7 @@
     {
      "id": "split",
      "name": "Outil en action",
-     "rhythm": "Tu ne parles pas · je monte",
+     "rhythm": "1 par jour · angelo.sas · tu ne parles pas, je monte",
      "how": "Dans l'app : Paramètres → Mode vidéo (pas le lien ?film=1). Toi à l'ordi en haut, ton écran en bas. Je mets le résultat au début et à la fin, j'accélère le milieu, avec le chrono et les étapes au milieu.",
      "steps": [
       [
@@ -155,12 +165,12 @@
   {
    "id": "brand",
    "name": "Marque",
-   "handle": "Où poster : Instagram ozbstacker.io + TikTok ozbstacker.io + Facebook + X",
+   "handle": "ozbstacker.io · TikTok + Instagram · acquisition qualifiée",
    "formats": [
     {
      "id": "md",
      "name": "Motion design",
-     "rhythm": "1 par jour · je monte tout",
+     "rhythm": "1 par jour · ozbstacker.io · je monte tout",
      "how": "Copie le texte → ElevenLabs (voix Victor) → envoie-moi l'audio",
      "shoot": [
       {
@@ -241,34 +251,34 @@
      ]
     },
     {
-     "id": "cp",
-     "name": "Carrousels",
-     "rhythm": "Instagram + TikTok ozbstacker + Telegram",
-     "how": "Envoie-moi les 3 cartes d'un joueur (Cockpit → Cartes → Télécharger). Je fais le carrousel.",
-     "shoot": [],
-     "post": [],
+     "id": "mdf",
+     "name": "Motion design + toi",
+     "rhythm": "1 par jour · ozbstacker.io · toi à l'écran + motion design",
+     "how": "Script écrit à la main, à partir d'un problème réel des parieurs (veille). Tu te filmes face caméra en lisant le script, je pose le motion design par-dessus, même charte que d'habitude.",
      "steps": [
       [
        "1",
-       "Couverture",
-       "Grosse accroche + la carte"
+       "Script",
+       "Je te le donne ici"
       ],
       [
        "2",
-       "Tweets courts",
-       "1 idée, 12 mots max"
+       "Tournage",
+       "Face caméra, lumière face à toi"
       ],
       [
        "3",
-       "Images",
-       "Carte annotée + éventail des 3 cartes"
+       "Envoi",
+       "Tu m'envoies la vidéo brute"
       ],
       [
        "4",
-       "Fin",
-       "« Ceux de ce soir sont déjà sur ozbstacker.io » + question"
+       "Montage",
+       "Je mets le motion design"
       ]
-     ]
+     ],
+     "shoot": [],
+     "post": []
     }
    ]
   }
